@@ -1,0 +1,55 @@
+
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+locale: "ar"
+
+collections:
+  - label: "Store Data"
+    name: "data"
+    files:
+      - label: "Products"
+        name: "products"
+        file: "data/products.json"
+        format: "json"
+        fields:
+          - label: "Items"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.price}} IQD"
+            fields:
+              - {label: "ID", name: "id", widget: "string"}
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Brand", name: "brand", widget: "string", required: false}
+              - {label: "Price (IQD)", name: "price", widget: "number", value_type: "int", min: 0}
+              - label: "Sizes"
+                name: "sizes"
+                widget: "list"
+                allow_add: true
+                field: {label: "Size", name: "size", widget: "string"}
+              - label: "Colors"
+                name: "colors"
+                widget: "list"
+                allow_add: true
+                field: {label: "Color", name: "color", widget: "string"}
+              - label: "Images"
+                name: "images"
+                widget: "list"
+                allow_add: true
+                field: {label: "Image", name: "image", widget: "image"}
+              - {label: "In Stock", name: "inStock", widget: "boolean", default: true}
+              - {label: "Description", name: "description", widget: "text", required: false}
+      - label: "Store Info"
+        name: "store"
+        file: "data/store.json"
+        format: "json"
+        fields:
+          - {label: "Store Name", name: "name", widget: "string"}
+          - {label: "Hero Text", name: "hero", widget: "string", required: false}
+          - {label: "WhatsApp (+964...)", name: "whatsapp", widget: "string", required: false}
+          - {label: "Facebook URL", name: "facebook", widget: "string", required: false}
+          - {label: "Instagram URL", name: "instagram", widget: "string", required: false}

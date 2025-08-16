@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "p-001",
+      "name": "Classic Sneaker",
+      "brand": "Tukma",
+      "price": 10000,
+      "currency": "IQD",
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43"
+      ],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "images": [
+        "/images/uploads/classic1.jpg"
+      ],
+      "inStock": true,
+      "description": "حذاء يومي خفيف ومريح، يناسب لبس الجامعة والشغل."
+    },
+    {
+      "id": "p-002",
+      "name": "Running Pro",
+      "brand": "Tukma",
+      "price": 15000,
+      "currency": "IQD",
+      "sizes": [
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "colors": [
+        "Blue",
+        "Gray"
+      ],
+      "images": [
+        "/images/uploads/running1.jpg"
+      ],
+      "inStock": true,
+      "description": "خفيف للركض والتمرين، نعل مريح وتهوية ممتازة."
+    }
+  ]
+}
