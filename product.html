@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>تفاصيل المنتج | Tukma Shoes</title>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <header class="bg-white shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="/" class="text-2xl font-bold"><span id="storeName">Tukma Shoes</span></a>
+      <nav class="flex items-center gap-4">
+        <a href="/" class="hover:underline">الرئيسية</a>
+        <a href="/admin/" class="px-3 py-1 rounded-xl bg-black text-white">دخول الإدارة</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8">
+    <div id="productContainer" class="grid gap-6 md:grid-cols-2">
+      <div>
+        <img id="mainImg" class="w-full rounded-2xl shadow-sm" src="" alt="">
+        <div id="thumbs" class="mt-3 flex gap-2"></div>
+      </div>
+      <div>
+        <h1 id="pName" class="text-3xl font-bold mb-2"></h1>
+        <div class="text-gray-600 mb-1"><span id="pBrand"></span></div>
+        <div class="text-xl font-extrabold mb-3"><span id="pPrice"></span> <span class="text-gray-500">دينار</span></div>
+        <div class="mb-3">المقاسات: <span id="pSizes" class="inline-flex gap-2 align-middle"></span></div>
+        <div class="mb-3">الألوان: <span id="pColors" class="inline-flex gap-2 align-middle"></span></div>
+        <p id="pDesc" class="text-gray-700 mb-6"></p>
+        <a id="waBtn" target="_blank" class="inline-block rounded-xl bg-green-600 text-white px-5 py-3">اطلب على واتساب</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-white border-t">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-sm flex items-center justify-between">
+      <span>© <span id="year"></span> <span id="footerStoreName">Tukma Shoes</span></span>
+    </div>
+  </footer>
+
+  <script src="/js/store.js"></script>
+  <script src="/js/product.js"></script>
+</body>
+</html>
